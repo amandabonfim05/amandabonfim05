@@ -31,21 +31,21 @@ fun_fact:    curious about astronomy and I love sports ⚽🔭
 
 ---
 
-## 🚀 Featured projects
+##  Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>⚖️ <a href="https://github.com/amandabonfim05/lading-page_tvb">Torres & Vilas Boas Law Firm</a></h3>
       <p>A <b>live</b> landing page for a law firm, with Google Ads conversion tracking through GTM. Zero dependencies, ~300 KB in total.</p>
-      <p>🌐 <a href="https://torresvilasboas.adv.br">torresvilasboas.adv.br</a></p>
+      <p> <a href="https://torresvilasboas.adv.br">torresvilasboas.adv.br</a></p>
       <img src="https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
       <img src="https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
       <img src="https://img.shields.io/badge/-Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white"/>
       <img src="https://img.shields.io/badge/-GTM-246FDB?style=flat-square&logo=googletagmanager&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/amandabonfim05/site_consultoria">Financial Consulting Platform</a></h3>
+      <h3> <a href="https://github.com/amandabonfim05/site_consultoria">Financial Consulting Platform</a></h3>
       <p>A full-stack app for clients, contracts, multi-step financial analysis, a goals dashboard and PDF reports. Serverless on AWS, provisioned with Terraform.</p>
       <img src="https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
       <img src="https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
@@ -56,7 +56,7 @@ fun_fact:    curious about astronomy and I love sports ⚽🔭
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/amandabonfim05/rpa_procont">Tax Automation Bots (RPA)</a></h3>
+      <h3> <a href="https://github.com/amandabonfim05/rpa_procont">Tax Automation Bots (RPA)</a></h3>
       <p>Python bots for an accounting firm. They check Brazil's federal tax portals (e-CAC, PGFN), solve CAPTCHAs with OCR, download documents and email reports. Windows builds are produced by GitHub Actions.</p>
       <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/-Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
@@ -64,7 +64,7 @@ fun_fact:    curious about astronomy and I love sports ⚽🔭
       <img src="https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
-      <h3>🕸️ <a href="https://github.com/amandabonfim05/Projeto-Banco-de-dados">Knoot: Knowledge Graph</a></h3>
+      <h3> <a href="https://github.com/amandabonfim05/Projeto-Banco-de-dados">Knoot: Knowledge Graph</a></h3>
       <p>Lets users connect ideas as an interactive graph. The database layer is PostgreSQL-heavy: 11 stored procedures, audit and statistics triggers, and trigram search indexes.</p>
       <img src="https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
       <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
@@ -73,14 +73,14 @@ fun_fact:    curious about astronomy and I love sports ⚽🔭
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>💬 <a href="https://github.com/amandabonfim05/ChatoBot">WhatsApp Support Bot</a></h3>
+      <h3> <a href="https://github.com/amandabonfim05/ChatoBot">WhatsApp Support Bot</a></h3>
       <p>A self-service chatbot for an accounting firm. It keeps conversation state in MongoDB, persists the WhatsApp session, and checks vacation dates against labor-law rules.</p>
       <img src="https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
       <img src="https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
       <img src="https://img.shields.io/badge/-Render-46E3B7?style=flat-square&logo=render&logoColor=black"/>
     </td>
     <td width="50%" valign="top">
-      <h3>🧩 <a href="https://github.com/amandabonfim05/projeto-compiladores">Static Checker (Compiler)</a></h3>
+      <h3> <a href="https://github.com/amandabonfim05/projeto-compiladores">Static Checker (Compiler)</a></h3>
       <p>A hand-written lexical analyzer and symbol table for an academic language, with a suite of 20 test cases. Built as a team project.</p>
       <img src="https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
     </td>
@@ -88,7 +88,7 @@ fun_fact:    curious about astronomy and I love sports ⚽🔭
 </table>
 
 <details>
-<summary><b>📁 More projects & coursework</b></summary>
+<summary><b> More projects & coursework</b></summary>
 <br/>
 
 | Project | Description | Stack |
@@ -104,7 +104,7 @@ fun_fact:    curious about astronomy and I love sports ⚽🔭
 
 ---
 
-## 🛠️ Tech stack
+##  Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,ts,js,python,react,nextjs,nodejs,express,spring,flask&perline=10" alt="Languages and frameworks"/>
@@ -124,7 +124,7 @@ fun_fact:    curious about astronomy and I love sports ⚽🔭
 
 ---
 
-## 📜 Certifications
+##  Certifications
 
 | | Certification | Issuer | Date |
 |:-:|---|---|---|
@@ -132,11 +132,11 @@ fun_fact:    curious about astronomy and I love sports ⚽🔭
 | <img src="https://skillicons.dev/icons?i=aws" width="28"/> | [AI Fundamentals](certificados/aws-fundamentos-ia.pdf) | AWS Treina Brasil | May 2026 |
 | <img src="https://skillicons.dev/icons?i=aws" width="28"/> | [Cloud Fundamentals](certificados/aws-fundamentos-nuvem.pdf) | AWS Treina Brasil | Apr 2026 |
 | <img src="https://skillicons.dev/icons?i=flutter" width="28"/> | [Mobile Apps with Flutter (30h)](certificados/flutter-ufba.pdf) | Federal University of Bahia (UFBA) | Oct 2024 |
-| 🍔 | [& CAMP Event](certificados/ifood-and-camp.pdf) | iFood | Mar 2026 |
+|  | [& CAMP Event](certificados/ifood-and-camp.pdf) | iFood | Mar 2026 |
 
 ---
 
-## 📊 GitHub stats
+##  GitHub stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amandabonfim05&layout=compact&langs_count=8&theme=dark&hide_border=true&bg_color=0d1117&title_color=F97316&text_color=c9d1d9" alt="Top languages"/>
