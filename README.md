@@ -1,113 +1,97 @@
 <div align="center">
 
-# Hi there! I'm Amanda 🤎
+# Olá, eu sou a Amanda 🤎
 
-### 💻 Software Engineering Student | Mobile & Back-End Developer 
+### Desenvolvedora Full-Stack · Estudante de Engenharia de Software · Salvador, BA
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F97316&center=true&vCenter=true&width=435&lines=Flutter+Developer+%F0%9F%93%B1;Back-End+in+progress+%E2%9A%99%EF%B8%8F;Cloud+%26+AI+enthusiast+%E2%98%81%EF%B8%8F;Always+learning+%F0%9F%8C%B1" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=F97316&center=true&vCenter=true&width=520&lines=Sites+em+produ%C3%A7%C3%A3o+para+clientes+reais;APIs+em+Node%2C+Java+e+Python;Automa%C3%A7%C3%A3o+(RPA)+e+ERP+Protheus;AWS+%2B+PostgreSQL" alt="Typing SVG" />
+
+<a href="https://www.linkedin.com/in/amanda-bonfim-9080b225b" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:amandabonfim05@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
 
 ---
 
-## About Me
+## Sobre mim
 
-Software Engineering student building projects, exploring concepts and turning ideas into reality through code.
-
-- 🎓 Studying **Software Engineering** at UCSAL (Universidade Católica de Salvador)
-- 💼 IT Intern at **Vitalmed** — systems development & technical support
-- 📱 Passionate about **mobile development** with Flutter
-- ☁️ Currently learning **Cloud & AI** (AWS + Santander) and **Systems Development** (SENAI)
-- 🤝 Open to collaborating on projects involving coding, learning, and innovation
-- ⚡ Fun fact: I'm curious about astronomy and I love sports!
+- 🎓 Engenharia de Software na **UCSAL** (Universidade Católica do Salvador), com previsão de conclusão em 2027
+- 💼 Estagiária de TI na **Vitalmed**: customizações e relatórios no ERP **TOTVS Protheus (AdvPL)** e documentação de processos financeiros
+- 🧾 Antes estagiei na **Procont Assessoria Contábil**, onde criei robôs de automação fiscal e um chatbot de atendimento
+- 🌐 Faço sites para clientes reais, do design no Figma ao deploy, domínio e Google Ads
+- ☁️ Certificada em AWS Cloud Practitioner
 
 ---
 
-## Technologies & Tools
+## ⭐ Projetos em destaque
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| **[Torres & Vilas Boas Advocacia](https://github.com/amandabonfim05/lading-page_tvb)** | Landing page **em produção** para um escritório de advocacia, com rastreamento de conversões no Google Ads | HTML · CSS · JS · Cloudflare · GTM |
+| **[Site Consultoria](https://github.com/amandabonfim05/site_consultoria)** | Plataforma de consultoria financeira: clientes, contratos, análises, dashboard e relatórios em PDF | React · Node · Prisma · PostgreSQL · AWS Lambda · Terraform |
+| **[RPA Procont](https://github.com/amandabonfim05/rpa_procont)** | Robôs que automatizam consultas no e-CAC e na PGFN, guias e envio de documentos | Python · Playwright · OpenCV · GitHub Actions |
+| **[Knoot](https://github.com/amandabonfim05/Projeto-Banco-de-dados)** | Grafo de conhecimento com procedures, triggers e busca com `pg_trgm` | Spring Boot · PostgreSQL · React · React Flow |
+| **[Procont Bot](https://github.com/amandabonfim05/ChatoBot)** | Chatbot de WhatsApp para atendimento de um escritório de contabilidade | Node · Express · MongoDB · Render |
+| **[Static Checker Ali2026-2](https://github.com/amandabonfim05/projeto-compiladores)** | Analisador léxico e tabela de símbolos (etapa de um compilador) | Java |
+
+<details>
+<summary><b>Outros projetos e trabalhos acadêmicos</b></summary>
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [LearnHub](https://github.com/amandabonfim05/LearnHub) | Plataforma de resumos acadêmicos com recomendação por área | Python · Flask · SQLite |
+| [App Mercado](https://github.com/amandabonfim05/App-market) | Lista de compras mobile | Flutter · Provider · SQLite |
+| [Visualizador GNSS](https://github.com/amandabonfim05/Prova-Programa-o-de-dispositivos-moveis) | Esfera celeste com satélites em tempo real | Android · Java |
+| [Registro de Trilhas](https://github.com/amandabonfim05/prova-dispositivos-moveis) | Trilhas com GPS e Google Maps | Android · Java |
+| [POOA](https://github.com/amandabonfim05/POOA) | Padrões Strategy e Factory | Java · Maven |
+| [ContactKeeper](https://github.com/amandabonfim05/ContactKeeper) · [GeoCalc](https://github.com/amandabonfim05/GeoCalc) | Exercícios de orientação a objetos | Java |
+
+</details>
+
+---
+
+## 🛠️ Tecnologias
+
+- **Linguagens:** Java · TypeScript · JavaScript · Python · SQL · AdvPL · Dart
+- **Back-end:** Node.js · Express · Spring Boot · Flask · Prisma · REST · JWT
+- **Front-end e mobile:** React · Next.js · HTML/CSS · Tailwind · Flutter · Android
+- **Dados:** PostgreSQL · MySQL · MongoDB · SQLite
+- **Cloud e DevOps:** AWS (Lambda, RDS, S3, CloudFront, Lightsail) · Terraform · Cloudflare · GitHub Actions · Linux
+- **Automação e ERP:** Playwright · UiPath · n8n · TOTVS Protheus
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,java,python,js,html,css,postgres,mysql,git,postman,aws&perline=6"/>
+  <img src="https://skillicons.dev/icons?i=java,ts,js,python,react,nextjs,nodejs,express,spring,flask,postgres,mysql,mongodb,prisma,aws,terraform,cloudflare,githubactions,flutter,linux&perline=10"/>
 </p>
 
 ---
 
-## Certifications
+## 📜 Certificações
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Flutter_Dev-UFBA-02569B?style=for-the-badge&logo=flutter&logoColor=white"/><br/>
-      <sub><b>Mobile Apps with Flutter</b></sub><br/>
-      <sub>Universidade Federal da Bahia</sub><br/>
-      <sub>30h · Oct 2024</sub>
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white"/><br/>
-      <sub><b>AWS Cloud Practitioner</b></sub><br/>
-      <sub>AWS Treina Brasil</sub><br/>
-      <sub>12h · May 2026</sub>
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/AWS-AI_Fundamentals-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/><br/>
-      <sub><b>AI Fundamentals</b></sub><br/>
-      <sub>AWS Treina Brasil</sub><br/>
-      <sub>2h · May 2026</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://img.shields.io/badge/AWS-Cloud_Fundamentals-527FFF?style=for-the-badge&logo=amazon-aws&logoColor=white"/><br/>
-      <sub><b>Cloud Fundamentals</b></sub><br/>
-      <sub>AWS Treina Brasil</sub><br/>
-      <sub>3h · Apr 2026</sub>
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/iFood-& CAMP_Event-EA1D2C?style=for-the-badge&logo=ifood&logoColor=white"/><br/>
-      <sub><b>& CAMP Event</b></sub><br/>
-      <sub>iFood</sub><br/>
-      <sub>Mar 2026</sub>
-    </td>
-    <td></td>
-  </tr>
-</table>
+| Certificação | Instituição | Data |
+|---|---|---|
+| [AWS Cloud Practitioner](certificados/aws-cloud-practitioner.pdf) | AWS Treina Brasil | mai/2026 |
+| [Fundamentos de IA](certificados/aws-fundamentos-ia.pdf) | AWS Treina Brasil | mai/2026 |
+| [Fundamentos de Nuvem](certificados/aws-fundamentos-nuvem.pdf) | AWS Treina Brasil | abr/2026 |
+| [Desenvolvimento de Apps com Flutter (30h)](certificados/flutter-ufba.pdf) | Universidade Federal da Bahia | out/2024 |
+| [& CAMP](certificados/ifood-and-camp.pdf) | iFood | mar/2026 |
 
 ---
 
-## 📌 Projects
+<details>
+<summary>🇺🇸 <b>English</b></summary>
 
-| Project | Description | Tech |
-|--------|-------------|------|
-| [App-market](https://github.com/amandabonfim05/App-market) | Market app where users manage shopping lists with item quantities and total value | Flutter / C++ |
-| [LearnHub](https://github.com/amandabonfim05/LearnHub) | Learning management system where students publish and organize summaries by theme | Python |
-| [ContactKeeper](https://github.com/amandabonfim05/ContactKeeper) | Contact agenda app that stores up to 50 contacts with personal info | Java |
-| [GeoCalc](https://github.com/amandabonfim05/GeoCalc) | Calculates perimeter and area of geometric shapes — OOP practice | Java |
-| [Chatbot](https://github.com/amandabonfim05/Chatbot) | Chatbot developed to optimize service and support flows | Node.JS |
+I'm a **full-stack developer** and Software Engineering student at UCSAL in Salvador, Brazil, graduating in 2027.
 
----
+- 💼 IT intern at **Vitalmed**, where I build customizations and reports in the **TOTVS Protheus ERP (AdvPL)**
+- 🧾 Previously interned at **Procont** (an accounting firm), where I built tax-automation bots in Python/Playwright and a WhatsApp customer-service chatbot
+- 🌐 I build websites for real clients end to end: Figma design, code, deployment, domain setup and Google Ads conversion tracking
+- ☁️ AWS Certified Cloud Practitioner
 
-## 📊 GitHub Stats
+Highlights: a live law-firm landing page, a financial-consulting platform (React + Node on AWS Lambda, provisioned with Terraform), RPA bots for Brazilian tax portals, and a knowledge-graph app with a PostgreSQL-heavy design (stored procedures, triggers, trigram search).
+
+</details>
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=amandabonfim05&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=F97316&icon_color=F97316&text_color=c9d1d9"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amandabonfim05&layout=compact&langs_count=7&theme=dark&hide_border=true&bg_color=0d1117&title_color=F97316&text_color=c9d1d9"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amandabonfim05&layout=compact&langs_count=8&theme=dark&hide_border=true&bg_color=0d1117&title_color=F97316&text_color=c9d1d9"/>
+  <img height="150" src="https://streak-stats.demolab.com/?user=amandabonfim05&theme=dark&hide_border=true&background=0d1117&stroke=F97316&ring=F97316&fire=F97316&currStreakLabel=F97316"/>
 </div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amandabonfim05&theme=dark&hide_border=true&background=0d1117&stroke=F97316&ring=F97316&fire=F97316&currStreakLabel=F97316" alt="GitHub Streak"/>
-</div>
-
----
-
-## 📬 Contact
-
-<p align="left">
-  <a href="mailto:amandabonfim05@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/amanda-bonfim-9080b225b" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/amandabonfim05" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
