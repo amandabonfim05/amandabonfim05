@@ -8,6 +8,7 @@
 </p>
 
 <p align="center">
+  <a href="https://amandabonfim05.github.io"><img src="https://img.shields.io/badge/Portfolio-F97316?style=for-the-badge&logo=rocket&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/amanda-bonfim-9080b225b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:amandabonfim05@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Salvador%2C%20Brazil-1f2937?style=for-the-badge&logo=googlemaps&logoColor=F97316" alt="Location"/>
